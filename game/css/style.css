@@ -1,0 +1,46 @@
+/* style.css — the page around the canvas. One job: present the game full
+   screen on a dark field, nothing more. All in-game art is drawn on canvas. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #02040a;
+  color: #dfe9f5;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  height: 100%;
+}
+
+#stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 8px;
+}
+
+#game {
+  display: block;
+  width: min(1280px, 100vw);
+  height: auto;
+  max-height: calc(100vh - 48px);
+  background: #04070f;
+  border: 1px solid #1c2f47;
+  border-radius: 6px;
+  cursor: crosshair;
+  outline: none;
+}
+
+#fallback {
+  max-width: 1280px;
+  margin: 10px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #8fa8c0;
+  text-align: center;
+}
